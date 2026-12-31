@@ -35,7 +35,7 @@ My journey into cybersecurity was heavily inspired by **[UNIXGUY](https://www.yo
 
 ---
 
-### 🔵 [SOC Home Lab — Final Year Project](./Projects/SOC-HomeLab/)
+### 🔵 [SOC Home Lab — Final Year Project](./SOC-Automation-PORTNET/)
 > Personal Lab | VMware Workstation | 5 VMs
 
 Full Security Operations Center built from scratch as my personal final year project.
@@ -50,7 +50,7 @@ Full Security Operations Center built from scratch as my personal final year pro
 
 ---
 
-### 🟠 [Enterprise Network Security @ PORTNET — Internship (2024–2025)](./Projects/PORTNET-Internship-2025/)
+### 🟠 [Enterprise Network Security @ PORTNET — Internship (2024–2025)](./Projects/PORTNET-Infrastructure-2024-2025/)
 > Internship | PORTNET S.A. — Morocco's National Single Window for Foreign Trade | VMware Workstation
 
 Designed and deployed a **secure, segmented enterprise network** simulating real-world infrastructure with layered firewalls, DMZ isolation, centralized monitoring, and identity management — aligned with PortNet's Zero Trust architecture goals.
@@ -111,6 +111,17 @@ Built a Python-based ransomware simulator to understand encryption mechanics and
 - Simulates the full ransom flow: encrypt → ransom message → passphrase check → decrypt
 
 **What it taught me:** why file integrity monitoring and endpoint detection matter, and how ransomware authors think about key storage and delivery.
+
+---
+
+### 🚩 [Operation VaultBreaker — Cyber Range & CTF](./Projects/CTF-VaultBreaker/)
+> Self-built CTF | Kali · Docker · OWASP Juice Shop · Metasploitable 2 · Custom AES-GCM vault (VaultX)
+
+A reproducible, 3-stage CTF with chained clues — web (Juice Shop) → network (Metasploitable 2) → crypto (a custom encrypted password manager I built). Flags aren't handed over; each stage leaks a clue to the next.
+
+- **VaultX:** Python vault using scrypt key derivation + AES-GCM with an authenticated header (AAD)
+- Designed so the final master password is crackable only from a custom story-based wordlist
+- Write-up kept spoiler-free so the range stays playable
 
 ---
 
